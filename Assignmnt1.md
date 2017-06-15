@@ -7,40 +7,54 @@ SAIJYOTHI GUDIBANDI
 
 Screenshots for the task execution:
 ** GitHub account and Repository Creating:**
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Remote_Repository_Creation.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Remote_Repository_Creation.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Clone_Remote_Repository_Creation1.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Clone_Remote_Repository_Creation1.JPG]]
 
 **Cloning that repository from remote to local:**
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Clone_Remote_Repository_Creation.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Clone_Remote_Repository_Creation.JPG]]
 
 **Creating 2 directories in local GitHub and committing that to remote GitHub:**
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Folder_Creation_local.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Folder_Creation_local.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Commit_local_remote.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Commit_local_remote.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Commit_local_remote1.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Commit_local_remote1.JPG]]
 
 **2.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to remote repository**
 
 Screenshots for task execution:
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Screenshots_sync.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Screenshots_sync1.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync1.JPG]]
 
 **3.Create a html document named “index.html” and place it in the source folder. Inside the html document write a report explaining what you did during the creation of the Git repository with screenshots included as images. The page should contain paragraphs, headings, unordered list, an ordered list ,at least two div & span elements, at least four block and inline elements.  The screenshots stored in documentation should be displayed as images at appropriate locations in the html file and should be clickable I.e. when you click the image, it should redirect you to the location of the image in the documentation in a new tab. The page should also include a YouTube video tutorial made by you which explains    
 
-a.	steps to create a repository and commit the “index.html” file to it.  
+a.	steps to create a repository and commit the “index.html” file to it.
+  
+b.	The video should have controls like play, pause, etc. (Hint: Google about “iframe” tag and how to use it to play YouTube video)**
 
 **Screenshots for the above task execution:**
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm1.JPG]]
 
-b.	The video should have controls like play, pause, etc. (Hint: Google about “iframe” tag and how to use it to play YouTube video)**
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm2.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm3.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm4.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm5.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm6.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm7.JPG]]
 
 **4.Sync both local repository with the source and documentation folders with the remote repository.**
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync.JPG]]
 
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync1.JPG]]
 
 **5.Create a wiki page for your lab assignment through GitHub.**
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Doumentation/Wiki%20Page.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Wiki%20Page.JPG]]
 
