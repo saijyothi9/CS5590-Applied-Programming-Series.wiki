@@ -48,11 +48,14 @@ There are image buttons, by clicking those image buttons, we would navigate to t
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm5.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots/prgm8.JPG]]
-
 This page has the video, for this I used the concept of iframe and we can control the video that means it have contols like pause, play, sound adjustment buttons like that.
 
+Below the video, we have a wiki link by using that Wiki page link we can navigate to the github wiki page link.
+Finally we have lab submission link and that has special feature like it will blink.
+
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm7.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm8.JPG]]
 
 **4.Sync both local repository with the source and documentation folders with the remote repository.**
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync.JPG]]
