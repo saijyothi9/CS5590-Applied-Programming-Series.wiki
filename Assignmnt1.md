@@ -63,5 +63,5 @@ Finally we have lab submission link and that has special feature like it will bl
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots_sync1.JPG]]
 
 **5.Create a wiki page for your lab assignment through GitHub.**
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Wiki%20Page.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/wiki_page.JPG]]
 
