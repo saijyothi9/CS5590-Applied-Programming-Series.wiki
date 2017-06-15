@@ -46,7 +46,7 @@ b.	The video should have controls like play, pause, etc. (Hint: Google about “
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm5.JPG]]
 
-[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm6.JPG]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots/prgm8.JPG]]
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm7.JPG]]
 
