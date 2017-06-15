@@ -42,11 +42,15 @@ b.	The video should have controls like play, pause, etc. (Hint: Google about “
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm3.JPG]]
 
+There are image buttons, by clicking those image buttons, we would navigate to the new window where the image is present in the documentation.
+
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm4.JPG]]
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm5.JPG]]
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/Screenshots/prgm8.JPG]]
+
+This page has the video, for this I used the concept of iframe and we can control the video that means it have contols like pause, play, sound adjustment buttons like that.
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment1/Documentation/Screenshots/prgm7.JPG]]
 
