@@ -6,6 +6,10 @@ With out bootstarp:
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment2/Documentation/screenshots/rwd1.JPG]]
 
+with bootstrap:
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment2/Documentation/screenshots/r_b.JPG]]
+
 2.Build your online resume1.Header with your name, picture and working links of contact details(like LinkedIn, email arranged horizontally)2.Horizontal navbar(using flex box) as well as vertical navbar(vertical nav-bar occupies one third of total page width). Both contain links for individual sections( education, skills, work experience, projects)) of the content3.Describe each individual section of content(occupies two third of space adjacent to vertical navigation bar) mentioned in the navigation bars using appropriate elements. 4.Use a footer and include information that you feel is suitable.5.Make the resume responsive and test it with different screen sizes. 6.As the screen size is reduced to smaller size(mobile size) a.the horizontal navigation bar should disappear and be replaced by vertical navigation barb.Vertical navigation bar should now occupy full width and appear where horizontal navigation bar was previously located I.e. below the header and on top of the content instead of being adjacent to it. c.The content which previous occupied two third space should occupy full width now.d.Each of the contact details which were earlierarranged horizontally below the name should now appear vertically7.Take screenshots of the resume at different screen sizes and show that the resume is designed responsively as mentioned.
 
 Below are the screenshots for responsive web page with different sizes:
