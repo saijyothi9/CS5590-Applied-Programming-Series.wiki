@@ -20,22 +20,36 @@
 **4.	Use bootstrap elements for login and registration pages.**
 **5.	Have a good UI for the GitHub user search page and display the retrieved elements from the API such that they align well in the page. **
 
-[[]]
+### Index page:
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/index.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/index1.JPG]]
 
-[[]]
+### Registration Page:
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/registration.JPG]]
 
-[[]]
+### Login Page:
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/login.JPG]]
 
-[[]]
+### Home page:
 
-[[]]
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/success1.JPG]]
 
-[[]]
+**Success on search:**
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/success2.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/success3.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/success4.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/success5.JPG]]
+
+**Fail on Search:**
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/fail.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment3/Documentation/Screenshots/fail1.JPG]]
