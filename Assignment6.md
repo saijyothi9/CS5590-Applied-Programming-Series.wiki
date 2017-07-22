@@ -34,6 +34,8 @@ Edit Details:
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment6/Documentation/edit_student1.JPG]]
 
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment6/Documentation/add_details.JPG]]
+
 Admin Login:
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment6/Documentation/admin_login.JPG]]
@@ -41,6 +43,8 @@ Admin Login:
 Admin Edit Page:
 
 [[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment6/Documentation/edit_admin.JPG]]
+
+[[https://github.com/saijyothi9/CS5590-Applied-Programming-Series/blob/master/Assignments/Assignment6/Documentation/add_details.JPG]]
 
 mongo lab:
 
